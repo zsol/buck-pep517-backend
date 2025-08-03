@@ -1,0 +1,10 @@
+prebuilt_python_library(
+    name = "wheel",
+    binary_src = "//:wheel",
+)
+
+python_test(
+    name = "test_wheel",
+    srcs = ["test_wheel.py"],
+    deps = [":wheel"],
+)

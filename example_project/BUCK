@@ -1,7 +1,14 @@
-# A list of available rules and their signatures can be found here: https://buck2.build/docs/prelude/globals/
+load("@prelude//python:python_wheel.bzl", "python_wheel")
 
-genrule(
-    name = "hello_world",
-    out = "out.txt",
-    cmd = "echo BUILT BY BUCK2> $OUT",
+python_library(
+    name = "example_project",
+    srcs = {f.removeprefix("src/"): f for f in glob(["src/**/*.py"])},
+    visibility = ["PUBLIC"],
+)
+
+python_wheel(
+    name = "wheel",
+    libraries = [":example_project"],
+    visibility = ["PUBLIC"],
+    python = "py3",
 )
