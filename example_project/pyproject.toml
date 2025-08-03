@@ -1,0 +1,12 @@
+[project]
+name = "example-buck-package"
+version = "0.1.0"
+description = "An example package built with Buck"
+readme = "README.md"
+authors = [{ name = "Example Author", email = "author@example.com" }]
+requires-python = ">=3.8"
+dependencies = []
+
+[build-system]
+requires = ["buck-pep517-backend"]
+build-backend = "buck_pep517_backend"

@@ -1,0 +1,12 @@
+[project]
+name = "buck-pep517-backend"
+version = "0.1.0"
+description = "A Python build backend that delegates to Buck"
+readme = "README.md"
+authors = [{ name = "Zsolt Dollenstein", email = "zsol.zsol@gmail.com" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
